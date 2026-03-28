@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>La Fontana - Cocktail Bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+<header>
+    <div class="header-content">
+        <h1>La Fontana</h1>
+        <p class="subtitle">Drinks • Kitchen • Vibes</p>
+    </div>
+</header>
+
+<div class="hero-image-container">
+    <div class="hero-overlay"></div> <div class="hero-text">
+    <p class="location">📍 Piazza Magna Grecia</p>
+    <h2>L'arte del bere bene</h2>
+</div>
+</div>
+
+<div class="filter-bar">
+    <button class="filter-btn active" onclick="filtra('tutti')">tutto</button>
+    <button class="filter-btn" onclick="filtra('miscelazione')">miscelazione</button>
+    <button class="filter-btn" onclick="filtra('classici')">i classici</button>
+    <button class="filter-btn" onclick="filtra('griglia')">la griglia</button>
+    <button class="filter-btn" onclick="filtra('hamburger')">hamburger</button>
+    <button class="filter-btn" onclick="filtra('analcolici e bevande')">analcolici e bevande</button>
+</div>
+
+
+<main id="menu-container">
+    <p class="status-msg">In attesa dei sapori...</p>
+</main>
+
+<footer>
+    <p>© 2026 LA FONTANA. All rights reserved.</p>
+    <p>Solo materie prime selezionate.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

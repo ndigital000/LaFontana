@@ -1,0 +1,66 @@
+{
+  "categorie": [
+    {
+      "nome": "La nostra Miscelazione",
+      "piatti": [
+        {
+          "nome": "Gin Tonic Premium",
+          "prezzo": "15.00",
+          "desc": "Selezione di Gin botanico, acqua tonica premium, limone e pepe rosa.",
+          "foto": "img/gin-top.jpg",
+          "tags": ["premium", "gin"]
+        },
+        {
+          "nome": "Smoked Old Fashioned",
+          "prezzo": "12.00",
+          "desc": "Bourbon riserva, zucchero grezzo, affumicatura al legno di melo.",
+          "foto": "img/smoked.jpg",
+          "tags": ["strong", "special"]
+        }
+      ]
+    },
+    {
+      "nome": "I Grandi Classici",
+      "piatti": [
+        {
+          "nome": "Spritz Aperol",
+          "prezzo": "7.00",
+          "desc": "Il re dell'aperitivo italiano.",
+          "foto": "img/spritz.jpg",
+          "tags": ["classico"]
+        },
+        {
+          "nome": "Negroni",
+          "prezzo": "8.00",
+          "desc": "Gin, Vermouth Rosso, Campari.",
+          "foto": "img/negroni.jpg",
+          "tags": ["classico"]
+        }
+      ]
+    },
+    {
+      "nome": "Dalla Griglia",
+      "piatti": [
+        {
+          "nome": "Tagliata di Manzo",
+          "prezzo": "22.00",
+          "desc": "300g di scottona, sale maldon e rosmarino.",
+          "foto": "img/tagliata.jpg",
+          "tags": ["carne", "griglia"]
+        }
+      ]
+    },
+    {
+      "nome": "analcolici e bevande",
+      "piatti": [
+        {
+          "nome": "Coca Cola",
+          "prezzo": "3.50",
+          "desc": "Lattina da 33cl.",
+          "foto": "img/coca.jpg",
+          "tags": ["analcolico"]
+        }
+      ]
+    }
+  ]
+}
